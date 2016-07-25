@@ -201,13 +201,13 @@ the scale will scale the render.
 The rendering contains ALOT of info. using color coded and sized bands inside nodes one can at a glimpse gather info about that node.
 ![Debug Rendering](http://i.imgur.com/rsMXa6K.png)
 
-*A Node is a Green Outer band when it is traversable by the solver.
-*A Node is a Red Outer band when it is not traversable by the solver.
-*A Node has a Cyan or Orange band next to specify it is the START or END Node.
-*A Node has a Yellow Band next to specify that it is a Neighbor to the currently looked at node by the solver.
-*A Node has a Magenta band next if it is part of the end path found by the solver.
-*A Node has a Red or Green band next if it is CLOSED(Not considered again by the solver) or OPEN(can be considered next)
-*A Node has a solid Cyan-ish inner if it is the currently being considered by the solver.
+* A Node is a Green Outer band when it is traversable by the solver.
+* A Node is a Red Outer band when it is not traversable by the solver.
+* A Node has a Cyan or Orange band next to specify it is the START or END Node.
+* A Node has a Yellow Band next to specify that it is a Neighbor to the currently looked at node by the solver.
+* A Node has a Magenta band next if it is part of the end path found by the solver.
+* A Node has a Red or Green band next if it is CLOSED(Not considered again by the solver) or OPEN(can be considered next)
+* A Node has a solid Cyan-ish inner if it is the currently being considered by the solver.
 
 The Node will point a line from it to its Parent.
 
